@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Table and Form </title>
+</head>
+
+<body>
+
+    <form>
+        <fieldset>
+            <legend align="center"> Login Page </legend>
+            <label> Enter the user name </label>
+            <input type="text" size="50" placeholder="Enter your username (ex:mercypriya)" required>
+            <br><br><br>
+            <label> Enter the email </label>
+            <input type="email" size="50" placeholder="Enter your email id" required>
+
+            <br><br>
+            <label> Enter the password </label>
+            <input type="password" size="40" placeholder="Enter the password" required maxlength="50">
+            <br><br>
+            <label> Gender </label>
+            <input type="radio" name="Gender" value="Gender"> <label>Male</label>
+            <input type="radio" name="Gender" value="Gender"> <label>Female</label>
+            <br><br>
+
+            <label>Skills</label>
+            <input type="checkbox" name="skills" value="HTML" checked><label>HTML</label>
+            <input type="checkbox" name="skills" value="CSS"><label>CSS</label>
+
+            <br><br>
+
+            <label>File Upload</label>
+            <input type="file"> 
+            <!--<-- <input type="file" multiple> 
+            <input type="file multiple accept=.pdf"-->
+
+            <br><br>
+
+            <label>DOB</label>
+            <input type="date">
+            <input type="datetime">
+            <input type="datetime-local">
+
+            <input type="number" step="2">
+            <input type="color">
+            <!-- <input type="number" step="2" readonly> -->
+            <!-- <input type="color" disabled> -->
+
+            
+
+            <select>
+                <option> HTML </option>
+                <option> CSS </option>
+            </select>
+
+            <!-- <select multiple> 
+                <option> HTML </option>
+                <option> CSS </option>
+            </select>  -->
+            <br><br>
+            <label> Search </label>
+            <input type="search">
+            
+
+            <br><br>
+
+
+            <input type="submit">
+            <input type="reset">
+            
+
+        </fieldset>
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <h1> TABLE </h1>
+    <table border="1" cellpadding="10" cellspacing="5">
+        <caption> Student Information </caption>
+        <thead>
+            <tr bgcolor="green">
+                <th> first_name </th>
+                <th> last_name</th>
+                <th> age </th>
+                <th> skills </th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td> ajay </td>
+                <td> akash </td>
+                <td> 22 </td>
+                <td> Java </td>
+            </tr>
+
+            <tr>
+                <td> adnan </td>
+                <td> sheik </td>
+                <td> 23 </td>
+                <td> React JS </td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td> badsha </td>
+                <td> malik </td>
+                <td> 25 </td>
+                <td> spring boot </td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <hr>
+
+    <h1>Merge</h1>
+    <table border="1" cellpadding="10" cellspacing="5">
+
+        <!-- <tr> 
+            <th> name </th>
+            <th> name</th>
+            <th> age </th>
+            <th> skills </th>
+
+        </tr> -->
+        <tr> 
+            <th colspan="2"> name </th>
+            <th rowspan="2"> age </th>
+            <th rowspan="2"> skills </th>
+        </tr>
+        <hr>
+        <tr>
+            <th> fname </th>
+            <th> lname</th>
+            <!-- <th> age </th> -->
+            <!-- <th> skills </th> -->
+        </tr>
+        
+        <hr>
+
+    
+        <tr>
+            <td> badsha </td>
+            <td> malik </td>
+            <td> 25 </td>
+            <td> spring boot </td>
+
+        <tr>
+            <td> adnan </td>
+            <td> sheik </td>
+            <td> 23 </td>
+            <td> React JS </td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
